@@ -6,7 +6,7 @@ keywords: Sanger sequencing viewer, ab1 chromatogram editor, LiftOver GUI deskto
 lang: en
 ---
 
-# Zajakin BioTools
+# Pawel Zajakin BioToolZ
 
 Lightweight, lightning-fast, and 100% portable open-source desktop GUI software for modern molecular biology and bioinformatics.
 
