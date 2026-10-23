@@ -2,11 +2,11 @@
 layout: default
 title: Pawel Zayakin (zajakin) | Open Source Bioinformatics & Software Tools
 description: Portfolio of Pawel Zayakin (Latvian Biomedical Research and Study Centre). Free desktop GUI tools and pipelines for bioinformatics, Sanger sequencing, LiftOver, small RNA-seq, and Docker infrastructure.
-keywords: bioinformatics software, Sanger chromatogram viewer, LiftOver GUI desktop, small RNA-seq analysis, Docker for bioinformatics, Pawel Zayakin, zajakin github
+keywords: bioinformatics software, Sanger chromatogram viewer, LiftOver GUI desktop, small RNA-seq analysis, Docker for bioinformatics, Pawel Zayakin, zajakin github, BioToolZ, ChromaZ, LiftOverZ, sRNAflow
 lang: en
 ---
 
-# Pawel Zayakin (zajakin)
+# Pawel Zayakin (zajakin) BioToolZ
 
 **Bioinformatics Software Developer & Researcher**  
 *Latvian Biomedical Research and Study Centre (BMC) / National Institute of Research and Innovation*  
