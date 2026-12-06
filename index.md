@@ -18,6 +18,8 @@ Welcome to my open-source software portfolio. Here you can find standalone deskt
 
 ## 💻 Flagship Desktop Applications (GUI)
 
+![ChromaZ — Contig Alignment Viewer & Chromatogram Editor](https://github.com/zajakin/ChromaZ/raw/main/docs/banner.png)
+
 ### 🧬 ChromaZ — Contig Alignment Viewer & Chromatogram Editor
 A lightweight, modern C++/Qt6 desktop alternative to bloated sequencing suites, built for high-precision trace analysis.
 *   **7+ Alignment Algorithms:** Built-in OLC/CAP3 (Sanger default), Gotoh, Smith-Waterman, and Wavefront Alignment (WFA).
@@ -25,6 +27,8 @@ A lightweight, modern C++/Qt6 desktop alternative to bloated sequencing suites, 
 *   **Lab Utilities:** REBASE restriction mapping, UniVec vector trimming, and 6-frame ORF translation.
 *   **Audio Proofreading:** Text-to-Speech (TTS) voice readout to verify sequences hands-free against paper notes.
 *   📦 [Get ChromaZ on GitHub](https://github.com/zajakin/ChromaZ)
+
+![LiftOverZ — genomic coordinate liftover between genome assemblies](https://github.com/zajakin/LiftOverZ/raw/main/assets/banner.png)
 
 ### 🗺️ LiftOverZ — Standalone Genomic Coordinates Converter
 Ditch the command-line bottlenecks. Perform fast, local coordinate conversions with complete biological validation.
