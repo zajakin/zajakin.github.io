@@ -12,6 +12,8 @@ Lightweight, lightning-fast, and 100% portable open-source desktop GUI software 
 
 ---
 
+![ChromaZ — Contig Alignment Viewer & Chromatogram Editor](https://github.com/zajakin/ChromaZ/raw/main/docs/banner.png)
+
 ## 🧬 ChromaZ — Contig Alignment Viewer & Chromatogram Editor
 
 A modern desktop replacement for bloated suites, built for high-precision trace analysis. 
@@ -24,6 +26,8 @@ A modern desktop replacement for bloated suites, built for high-precision trace 
 👉 [**Get ChromaZ on GitHub**](https://github.com/zajakin/ChromaZ)
 
 ---
+
+![LiftOverZ — genomic coordinate liftover between genome assemblies](https://github.com/zajakin/LiftOverZ/raw/main/assets/banner.png)
 
 ## 🗺️ LiftOverZ — Genomic Coordinates Assembly Converter
 
